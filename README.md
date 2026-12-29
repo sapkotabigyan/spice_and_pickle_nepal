@@ -1,17 +1,21 @@
-# spice_and_pickle_nepal
+# Spice & Pickle Nepal
 
-A new Flutter project.
+A Flutter storefront for discovering small-batch Nepali pickles. The app
+includes a refreshed welcome and onboarding flow, sign-in and registration
+screens, and a dashboard with home, shop, orders, and profile sections.
 
-## Getting Started
+## Run locally
 
-This project is a starting point for a Flutter application.
+```sh
+flutter pub get
+flutter run
+```
 
-A few resources to get you started if this is your first Flutter project:
+Run the dashboard widget tests with:
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+```sh
+flutter test
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+The app uses the bundled Manrope font. Its SIL Open Font License is included in
+`assets/fonts/OFL-Manrope.txt`.
