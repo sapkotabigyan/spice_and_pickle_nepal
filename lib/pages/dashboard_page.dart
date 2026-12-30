@@ -607,7 +607,7 @@ class _DashboardPageState extends State<DashboardPage> {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        'Welcome, pickle lover!',
+                        'Good food, happy you!',
                         style: TextStyle(
                           color: AppColors.ink,
                           fontWeight: FontWeight.w800,
@@ -615,7 +615,7 @@ class _DashboardPageState extends State<DashboardPage> {
                       ),
                       SizedBox(height: 4),
                       Text(
-                        'Sign in to keep your details handy.',
+                        'Sign in to save favorites and order with ease',
                         style: TextStyle(color: AppColors.muted, fontSize: 12),
                       ),
                     ],
